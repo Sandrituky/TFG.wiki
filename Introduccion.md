@@ -9,5 +9,6 @@ Esta aplicación debe cumplir con las siguientes funciones mínimas:
 * Que el administrador pueda cambiar el estado de los animales reservados, aceptando o rechazando la adopción solicitada. 
 * Controlar el registro de valores para impedir que se registren datos no válidos, así como la mayoría de edad del usuario, la validez del DNI, la fecha de nacimiento, etc… realizando las comprobaciones necesarias tanto en front-end como en back-end.
 * Redireccionar los errores pertinentes a un mensaje en pantalla a los usuarios. 
+* Permitir a los usuarios modificar sus datos, incluyendo los datos de acceso.
 
 ![animales](https://i.imgur.com/QJTpw4l.jpg)
