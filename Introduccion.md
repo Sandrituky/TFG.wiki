@@ -7,7 +7,7 @@ Esta aplicación debe cumplir con las siguientes funciones mínimas:
 * Distinguir a dos tipos de usuario: administradores (de las protectoras) y usuarios finales (clientes), controlando los permisos y accesos que tiene cada uno. 
 * Ofrecer la posibilidad de reservar un animal que esté en adopción a los usuarios, así como también la posibilidad de poder cancelarla. 
 * Que el administrador pueda cambiar el estado de los animales reservados, aceptando o rechazando la adopción solicitada. 
-* Controlar el registro de valores para impedir que se registren datos no válidos, así como la mayoría de edad del usuario, la validez del DNI, la fecha de nacimiento, etc… realizando varias comprobaciones en back-end.
+* Controlar el registro de valores para impedir que se registren datos no válidos, así como la mayoría de edad del usuario, la validez del DNI, la fecha de nacimiento, etc… realizando las comprobaciones necesarias tanto en front-end como en back-end.
 * Redireccionar los errores pertinentes a un mensaje en pantalla a los usuarios. 
 
 ![animales](https://i.imgur.com/QJTpw4l.jpg)
