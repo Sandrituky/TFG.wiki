@@ -1,5 +1,3 @@
-![imagen](https://i.imgur.com/DMC3bFa.png)
-
 El objetivo principal del proyecto es el desarrollo de una aplicación web que sirva como solución a las protectoras de animales domésticos a la hora de gestionar fácilmente la adopción de animales y poder darse a conocer. 
 Esta aplicación debe cumplir con las siguientes funciones mínimas:
 
@@ -11,3 +9,5 @@ Esta aplicación debe cumplir con las siguientes funciones mínimas:
 * Que el administrador pueda cambiar el estado de los animales reservados, aceptando o rechazando la adopción solicitada. 
 * Controlar el registro de valores para impedir que se registren datos no válidos, así como la mayoría de edad del usuario, la validez del DNI, la fecha de nacimiento, etc… realizando varias comprobaciones en back-end.
 * Redireccionar los errores pertinentes a un mensaje en pantalla a los usuarios. 
+
+![animales](https://i.imgur.com/QJTpw4l.jpg)
