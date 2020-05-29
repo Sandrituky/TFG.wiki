@@ -1,4 +1,4 @@
-https://imgur.com/DMC3bFa
+![imagen](https://i.imgur.com/DMC3bFa.png)
 
 El objetivo principal del proyecto es el desarrollo de una aplicación web que sirva como solución a las protectoras de animales domésticos a la hora de gestionar fácilmente la adopción de animales y poder darse a conocer. 
 Esta aplicación debe cumplir con las siguientes funciones mínimas:
